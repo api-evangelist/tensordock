@@ -92,14 +92,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tensordock Agentic Access](https://apis.io/agentic-access/tensordock/tensordock-agentic-access/)
+- [TensorDock Agentic Access](https://apis.io/agentic-access/tensordock/tensordock-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
+- [AuthCredentials](https://apis.io/schemas/tensordock/tensordock-auth-credentials/)
+- [ContainerDeployRequest](https://apis.io/schemas/tensordock/tensordock-container-deploy-request/)
+- [CreateSecretRequest](https://apis.io/schemas/tensordock/tensordock-create-secret-request/)
+- [DeployRequest](https://apis.io/schemas/tensordock/tensordock-deploy-request/)
+- [DeployResponse](https://apis.io/schemas/tensordock/tensordock-deploy-response/)
 - [TensorDock Hostnode](https://apis.io/schemas/tensordock/tensordock-hostnode/)
+- [HostnodeMap](https://apis.io/schemas/tensordock/tensordock-hostnode-map/)
 - [TensorDock Instance](https://apis.io/schemas/tensordock/tensordock-instance/)
+- [InstantDeployRequest](https://apis.io/schemas/tensordock/tensordock-instant-deploy-request/)
+- [ModifyRequest](https://apis.io/schemas/tensordock/tensordock-modify-request/)
+- [SecretListResponse](https://apis.io/schemas/tensordock/tensordock-secret-list-response/)
+- [SecretResponse](https://apis.io/schemas/tensordock/tensordock-secret-response/)
+- [SpotValidationResponse](https://apis.io/schemas/tensordock/tensordock-spot-validation-response/)
+- [SuccessResponse](https://apis.io/schemas/tensordock/tensordock-success-response/)
+- [VirtualMachine](https://apis.io/schemas/tensordock/tensordock-virtual-machine/)
 
 #### JSON-LD (1)
 
@@ -117,11 +130,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Tensordock Create Instance Example](https://apis.io/examples/tensordock/tensordock-create-instance-example/)
-- [Tensordock Create Secret Example](https://apis.io/examples/tensordock/tensordock-create-secret-example/)
-- [Tensordock List Hostnodes Example](https://apis.io/examples/tensordock/tensordock-list-hostnodes-example/)
-- [Tensordock List Instances Example](https://apis.io/examples/tensordock/tensordock-list-instances-example/)
-- [Tensordock Spot Validate New Example](https://apis.io/examples/tensordock/tensordock-spot-validate-new-example/)
+- [TensorDock Create Instance Example](https://apis.io/examples/tensordock/tensordock-create-instance-example/)
+- [TensorDock Create Secret Example](https://apis.io/examples/tensordock/tensordock-create-secret-example/)
+- [TensorDock List Hostnodes Example](https://apis.io/examples/tensordock/tensordock-list-hostnodes-example/)
+- [TensorDock List Instances Example](https://apis.io/examples/tensordock/tensordock-list-instances-example/)
+- [TensorDock Spot Validate New Example](https://apis.io/examples/tensordock/tensordock-spot-validate-new-example/)
 
 #### Collections (11)
 
@@ -150,26 +163,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tensordock Authentication](https://apis.io/security/tensordock/tensordock-authentication/)
-- [Tensordock Domain Security](https://apis.io/security/tensordock/tensordock-domain-security/)
+- [TensorDock Authentication](https://apis.io/security/tensordock/tensordock-authentication/)
+- [TensorDock Domain Security](https://apis.io/security/tensordock/tensordock-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tensordock Plans Pricing](https://apis.io/plans/tensordock/tensordock-plans-pricing/)
+- [TensorDock Plans Pricing](https://apis.io/plans/tensordock/tensordock-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tensordock Rate Limits](https://apis.io/rate-limits/tensordock/tensordock-rate-limits/)
+- [TensorDock Rate Limits](https://apis.io/rate-limits/tensordock/tensordock-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tensordock Finops](https://apis.io/finops/tensordock/tensordock-finops/)
+- [TensorDock Finops](https://apis.io/finops/tensordock/tensordock-finops/)
 
 ## Where to find this API
 
@@ -188,18 +201,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.8** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 55.0 |
+| Contract quality | 61.9 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 65.5 |
-| Access clarity | 92.1 |
+| Access clarity | 89.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -224,8 +237,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tensordock/](https://apis.io/providers/tensordock/).
 
