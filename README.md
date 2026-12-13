@@ -152,6 +152,20 @@ Postman and Open Collection request collections.
 - [TensorDock Instances API](https://apis.io/collections/tensordock/postman-tensordock-instances-api/)
 - [TensorDock Instances Secrets API](https://apis.io/collections/tensordock/postman-tensordock-secrets-api/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TensorDock Authorization Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-authorization-api-phrasing-overlay/)
+- [TensorDock Billing Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-billing-api-phrasing-overlay/)
+- [TensorDock Containers Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-containers-api-phrasing-overlay/)
+- [TensorDock Hostnodes Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-hostnodes-api-phrasing-overlay/)
+- [TensorDock Instances Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-instances-api-phrasing-overlay/)
+- [TensorDock Instant Vms Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-instant-vms-api-phrasing-overlay/)
+- [TensorDock Secrets Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-secrets-api-phrasing-overlay/)
+- [TensorDock Spot Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-spot-api-phrasing-overlay/)
+- [TensorDock Virtual Machines Api Phrasing Overlay](https://apis.io/overlays/tensordock/tensordock-virtual-machines-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
